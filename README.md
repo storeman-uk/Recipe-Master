@@ -60,7 +60,7 @@
 ## Download
 
 ### Windows
-* [Download Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
+* [Download Windows Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
 
 ### Android Companion App (Direct APK)
 * [Download RecipeMaster.apk (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMaster.apk)
@@ -69,18 +69,6 @@
 Because the Android companion app is hosted directly on GitHub rather than the Google Play Store, follow these quick steps to install it on your phone or tablet:
 
 1. **Download the APK:** Tap [Download RecipeMaster.apk (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMaster.apk) on your Android device to download the installer.
-2. **Open the file:** Tap the downloaded `RecipeMaster.apk` file in your browser's **Downloads** list or your device's **Files** app.
-3. **Allow unknown apps:** If prompted with a security message (*"For your security, your phone currently isn't allowed to install unknown apps from this source"*), tap **Settings**, toggle on **Allow from this source**, and tap **Back**.
-4. **Install:** Tap **Install**. Google Play Protect may ask to scan the app if it hasn't seen it before—agree to this and wait a few seconds for the check to complete. Once the scan finishes, tap **Install** again and wait a moment for **Recipe Master** to appear on your home screen.
-)
-
-### Android Companion App (Direct APK)
-* [Download RecipeMaster.apk (v2.1.2)](https://github.com)
-
-## How to Install on Android (Sideloading)
-Because the Android companion app is hosted directly on GitHub rather than the Google Play Store, follow these quick steps to install it on your phone or tablet:
-
-1. **Download the APK:** Tap [Download RecipeMaster.apk (v2.1.2)](https://github.com) on your Android device to download the installer.
 2. **Open the file:** Tap the downloaded `RecipeMaster.apk` file in your browser's **Downloads** list or your device's **Files** app.
 3. **Allow unknown apps:** If prompted with a security message (*"For your security, your phone currently isn't allowed to install unknown apps from this source"*), tap **Settings**, toggle on **Allow from this source**, and tap **Back**.
 4. **Install:** Tap **Install**. Google Play Protect may ask to scan the app if it hasn't seen it before—agree to this and wait a few seconds for the check to complete. Once the scan finishes, tap **Install** again and wait a moment for **Recipe Master** to appear on your home screen.
