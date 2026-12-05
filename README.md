@@ -18,7 +18,8 @@
 
 | Home Screen | Recipe View | Cooking View | Wi-Fi Sync |
 | :---: | :---: | :---: | :---: |
-| <img alt="Home Screen android" src="https://github.com/user-attachments/assets/a2264e40-3ea7-483b-bb77-6d2c384b8b46" /> | <img alt="Recipe View android" src="https://github.com/user-attachments/assets/bbeab3e4-619f-4f5d-8928-3dd2f3028502" /> | <img alt="Cooking view android" src="https://github.com/user-attachments/assets/f9ec7c47-dcb5-4f4e-bdfe-12e28e7324e4" /> | <img alt="wifi sync android" src="https://github.com/user-attachments/assets/7e6a807d-02e9-431c-8898-dd2c2005355f" /> |
+| <img alt="Home Screen android" src="https://github.com/user-attachments/assets/a2264e40-3ea7-483b-bb77-6d2c384b8b46" /> | <img alt="Recipe View android" src="https://github.com/user-attachments/assets/bbeab3e4-619f-4f5d-8928-3dd2f3028502" /> | <img alt="Cooking view android" src="https://github.com/user-attachments/assets/f9ec7c47-dcb5-4f4e-bdfe-12e28e7324e4" /> | <img alt="wifi sync android" src="https://github.com/user-attachments/assets/7e6a807d-02e9-431c-8898-dd2c2005355f" /> 
+[View VirusTotal Security Scan](https://www.virustotal.com/gui/url/65ed73c8161bd6b39dae95e681102cf218c782bf94eefaad3f3f9b353bf5dd52/detection)
 
 ## Why Recipe Master?
 * **100% Free Forever:** Totally free to download and use, with no one-off payments, paywalls, or recurring subscriptions.
