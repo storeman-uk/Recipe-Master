@@ -49,7 +49,7 @@
 ## Download
 
 ### Windows
-* [Download Recipe Master on the Microsoft Store](https://microsoft.com)
+* [Download Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
 
 ### Android Companion App (Direct APK)
 * [Download RecipeMaster.apk (v2.1.2)](https://github.com)
