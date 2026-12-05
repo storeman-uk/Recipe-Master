@@ -63,7 +63,7 @@
 * [Download Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
 
 ### Android Companion App (Direct APK)
-* [Download RecipeMaster.apk (v2.1.2)](https://github.com)
+* [Download RecipeMaster.apk (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/tag/v2.1.2))
 
 ## How to Install on Android (Sideloading)
 Because the Android companion app is hosted directly on GitHub rather than the Google Play Store, follow these quick steps to install it on your phone or tablet:
