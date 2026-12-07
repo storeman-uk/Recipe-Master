@@ -4,7 +4,7 @@
 
 ## Screenshots
 
-### Windows App
+### Windows & Linux App
 
 | Categories View | Recipe View |
 | :---: | :---: |
@@ -50,6 +50,10 @@
 
 ### Windows
 * [Download Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
+
+### Linux (ZIP)
+* [Download RecipeMasterlinux-x64.zip (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMasterlinux-x64.zip)
+## install.sh script creates both an Applications menu entry and a Desktop shortcut in addition to setting executable permissions
 
 ### Android Companion App (Direct APK)
 * [Download RecipeMaster.apk (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/tag/v2.1.2)
