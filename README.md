@@ -54,7 +54,7 @@
 ### Linux (ZIP)
 * [Download RecipeMasterlinux-x64.zip (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMaster-linux-x64.zip)
 ## install.sh script creates both an Applications menu entry and a Desktop shortcut in addition to setting executable permissions
-
+* [View VirusTotal Security Scan](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMaster-linux-x64.zip)
 ### Android Companion App (Direct APK)
 * [Download RecipeMaster.apk (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/tag/v2.1.2)
 * [View VirusTotal Security Scan](https://www.virustotal.com/gui/url/65ed73c8161bd6b39dae95e681102cf218c782bf94eefaad3f3f9b353bf5dd52/detection)
