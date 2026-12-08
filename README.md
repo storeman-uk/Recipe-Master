@@ -52,7 +52,7 @@
 * [Download Recipe Master on the Microsoft Store](https://apps.microsoft.com/detail/9N2NPCW9FXS1)
 
 ### Linux (ZIP)
-* [Download RecipeMasterlinux-x64.zip (v2.1.2)](https://github.com/storeman-uk/Recipe-Master/releases/download/v2.1.2/RecipeMasterlinux-x64.zip)
+* [Download RecipeMasterlinux-x64.zip (v2.1.2)](sha256:210cd8b6baab36fd94b10519efbdafc700f2217a6363c63d55ae95f89a5c4fe6)
 ## install.sh script creates both an Applications menu entry and a Desktop shortcut in addition to setting executable permissions
 
 ### Android Companion App (Direct APK)
